@@ -6,7 +6,6 @@ Any recommendations or suggetions are much appreciated.
 
 
 - 📫 How to reach me: 
-Github: pacom4n
 Gmail: pacom4n90@gmail.com
 
 
@@ -25,8 +24,8 @@ Gmail: pacom4n90@gmail.com
 
 
 
-- ⚡ Fun fact: ...
---> I am not looking to code for a living, but if I find it entertaining enough I might give it a chance ;)
+- ⚡ Fun fact:
+I am not looking to code for a living, but if I find it entertaining enough I might give it a chance ;)
 
 ## Future achivements
 I would like to get to a point to develop my code skills to put any kind of ideas into reality! :)
